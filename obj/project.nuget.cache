@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "8Legfvm/iPQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\usa-dgiotc\\Desktop\\IOTC_Share_Project\\IOTC-SHARE-V8-PIN\\iotc_v5_arabic\\IOTC_Share.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\usa-dgiotc\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\usa-dgiotc\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\usa-dgiotc\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\usa-dgiotc\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}

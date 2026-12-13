@@ -1,0 +1,16 @@
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\bin\Debug\net8.0-windows\IOTC_Share.exe
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\bin\Debug\net8.0-windows\IOTC_Share.deps.json
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\bin\Debug\net8.0-windows\IOTC_Share.runtimeconfig.json
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\bin\Debug\net8.0-windows\IOTC_Share.runtimeconfig.dev.json
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\bin\Debug\net8.0-windows\IOTC_Share.dll
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\bin\Debug\net8.0-windows\IOTC_Share.pdb
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.AssemblyInfoInputs.cache
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.AssemblyInfo.cs
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.csproj.CoreCompileInputs.cache
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.dll
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\refint\IOTC_Share.dll
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.pdb
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.genruntimeconfig.cache
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\ref\IOTC_Share.dll
+C:\Users\usa-dgiotc\Desktop\IOTC_Share_Project\IOTC-SHARE-V8-PIN\iotc_v5_arabic\obj\Debug\net8.0-windows\IOTC_Share.csproj.Up2Date

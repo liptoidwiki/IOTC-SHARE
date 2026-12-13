@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "IOTC_Share/1.0.0": {
+        "runtime": {
+          "IOTC_Share.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IOTC_Share/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
